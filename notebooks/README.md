@@ -1,5 +1,5 @@
-# Shkala AI — notebooks
+# Robymo AI — notebooks
 
-Код статей https://shkala.ai у вигляді Jupyter-ноутбуків. Відкрийте будь-який файл у Google Colab.
+Код статей https://robymoai.com у вигляді Jupyter-ноутбуків. Відкрийте будь-який файл у Google Colab.
 
-Code from the articles at https://shkala.ai as Jupyter notebooks.
+Code from the articles at https://robymoai.com as Jupyter notebooks.

@@ -1,10 +1,10 @@
-# Shkala AI — notebooks
+# Robymo AI — notebooks
 
-Код статей безкоштовного маршруту з машинного навчання [Shkala AI](https://shkala.ai) у вигляді Jupyter-ноутбуків. Кожен ноутбук відкривається в Google Colab кнопкою на сторінці статті — нічого не потрібно встановлювати.
+Код статей безкоштовного маршруту з машинного навчання [Robymo AI](https://robymoai.com) у вигляді Jupyter-ноутбуків. Кожен ноутбук відкривається в Google Colab кнопкою на сторінці статті — нічого не потрібно встановлювати.
 
-Код статей бесплатного маршрута по машинному обучению [Shkala AI](https://shkala.ai/ru/) в виде Jupyter-ноутбуков — открываются в Google Colab кнопкой на странице статьи.
+Код статей бесплатного маршрута по машинному обучению [Robymo AI](https://robymoai.com/ru/) в виде Jupyter-ноутбуков — открываются в Google Colab кнопкой на странице статьи.
 
-Code from the articles of the free machine learning roadmap [Shkala AI](https://shkala.ai/en/) as Jupyter notebooks. Open any of them in Google Colab from the article page.
+Code from the articles of the free machine learning roadmap [Robymo AI](https://robymoai.com/en/) as Jupyter notebooks. Open any of them in Google Colab from the article page.
 
 ## Структура
 
@@ -24,4 +24,4 @@ notebooks/
 
 ## Використання
 
-Код можна використовувати для навчання й у некомерційних навчальних матеріалах з посиланням на джерело. Код надається «як є», без гарантій. Повні умови: https://shkala.ai/terms/
+Код можна використовувати для навчання й у некомерційних навчальних матеріалах з посиланням на джерело. Код надається «як є», без гарантій. Повні умови: https://robymoai.com/terms/
